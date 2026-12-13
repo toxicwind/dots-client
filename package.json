@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "bun --hot run estate_dots_client.py",
+    "dev": "bun --hot run pens_dots_client.py",
     "test": "bun test",
     "typecheck": "tsgo --noEmit -p tsconfig.json",
     "lint": "biome check .",
